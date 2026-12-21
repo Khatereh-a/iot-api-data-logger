@@ -143,7 +143,7 @@ Each **try** link is a complete URL (endpoint + parameters), so it opens in the 
 
 **Why:** before you write a driver for a new sensor, you first send it a few commands by hand in a serial terminal and look at what comes back. We do the same with an API, and **the browser is our terminal**. The documentation doesn't always say everything. For example, it doesn't show a full "current" answer, and it doesn't say what happens over the limit.
 
-**You need:** only a browser (Edge). Each test below is a link: click it and look at the answer.
+**You need:** only a browser (Edge, Chrome or any other). Each test below is a link: click it and look at the answer.
 
 ```mermaid
 flowchart LR
@@ -217,7 +217,7 @@ Every error has the same shape: status **400** and a `reason` in plain words.
 
 Look at the headers, not only the body. Limits are often reported there, like a status register next to the data register. The page hides them; there are two ways to see them:
 
-- **In Edge:** open test 1, press **F12** → **Network** tab → press **F5** to reload → click the `forecast?...` line → **Headers** → *Response headers*.
+- **In Edge or Chrome:** open test 1, press **F12** → **Network** tab → press **F5** to reload → click the `forecast?...` line → **Headers** → *Response headers*.
 - **In Python** (status, headers and body):
 
 ```python

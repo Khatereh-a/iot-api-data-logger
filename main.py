@@ -5,6 +5,7 @@ Starts IoT API Data Logger in its own window.
     close the window  -> the app server stops too
 
 The app server (Streamlit) makes the page; the Edge window shows it, without address bar.
+No Edge on this PC: the page opens in the default browser, and a message box stops the app.
 They talk inside this PC only (127.0.0.1), on the first free port from 8765 to 8784.
 """
 

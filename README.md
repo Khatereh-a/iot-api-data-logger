@@ -101,7 +101,7 @@ iot-api-data-logger/
 | File | What it is | Input → Output |
 |---|---|---|
 | [start.bat](start.bat) | Double-click to start the app | – → runs `main.py` |
-| [main.py](main.py) | Launcher: starts the app on this PC, opens it in its own Edge window, stops it when the window closes | – → window |
+| [main.py](main.py) | Launcher: starts the app on this PC, opens it in its own Edge window (no Edge: your default browser), stops it when the window closes | – → window |
 | [app.py](app.py) | The window: city search, Start / Stop, past days, status light, newest rows | clicks → calls the other files |
 | [source.py](source.py) | The **only** file that talks to the API (replaced in version 2) | city → values (time, temperature, humidity, wind) |
 | [logbook.py](logbook.py) | Adds rows to the Excel file safely: no repeated times, never half-written | values → Excel file |
@@ -132,7 +132,7 @@ iot-api-data-logger/
 
 ## Quick start (Windows)
 
-Needs [Python 3.12](https://www.python.org/downloads/) and Microsoft Edge.
+Needs [Python](https://www.python.org/downloads/) 3.10 or newer (tested with 3.12). Microsoft Edge, already on Windows 10 and 11, gives the app its own window; without Edge, the app opens in your default browser.
 
 ```bash
 git clone https://github.com/Khatereh-a/iot-api-data-logger.git

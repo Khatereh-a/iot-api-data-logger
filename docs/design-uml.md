@@ -224,7 +224,7 @@ flowchart LR
 |---|---|
 | `main.py` | Starts the server, opens the window, stops the server when the window closes |
 | Streamlit server | Runs `app.py`: the page and the logging |
-| Edge | Shows the page in its own window |
+| Edge | Shows the page in its own window (no Edge: the default browser shows it in a normal tab) |
 
 | Question | Answer |
 |---|---|
