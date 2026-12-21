@@ -16,7 +16,7 @@ Websites *show* IoT data. To *analyse* it, you need it in files. This app gets t
 
 IoT devices send data to a server, and a website shows it. This app gets the **same data through the same API**, but keeps it for analysis.
 
-> **Where the idea comes from:** at work, our IoT devices send data to a server, and to analyse it we had to download it from the website, one variable of one device at a time. I built a local app that reads it through the server's API instead, automatically and in real time, without changing the server: backend changes are best reserved for mature, long-term features. ([More](docs/project-definition.md#1-the-idea))
+> **Where the idea comes from:** at work, our IoT devices send data to a server, and to analyse it we had to download it from the website, one variable of one device at a time. I built a local app that reads it through the server's API instead, automatically and in real time, without changing the server: backend changes are best reserved for mature, long-term features.
 
 ```mermaid
 flowchart LR
