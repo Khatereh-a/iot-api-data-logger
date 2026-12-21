@@ -80,7 +80,7 @@ One live check, every 15 minutes:
 Needs [Python 3.12](https://www.python.org/downloads/) and Microsoft Edge.
 
 ```bash
-git clone https://github.com/<your-account>/iot-api-data-logger.git
+git clone https://github.com/Khatereh-a/iot-api-data-logger.git
 cd iot-api-data-logger
 pip install -r requirements.txt
 ```
