@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Your own settings and data stay on your PC
+settings.ini
+app.log
+*.xlsx
+~tmp_*
