@@ -2,7 +2,6 @@
 
 *A Windows application that collects measurements through an API and logs them automatically to Excel.*
 
-
 ## 1. The idea
 
 In many IoT projects, embedded devices send their measurements to a server, and customers see the data on a website. The **backend** on the server does the work and keeps the data in a **database**. The **frontend** (the website) gets the data from the backend through an **API** and displays it.
